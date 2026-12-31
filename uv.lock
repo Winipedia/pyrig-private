@@ -1473,16 +1473,16 @@ dev = [
 
 [[package]]
 name = "pyrig-private-overrides"
-version = "1.2.17"
+version = "1.2.19"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyrig" },
     { name = "pyrig-private" },
     { name = "pyrig-public" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b1/7c/825b8759417168c5e4c907d5ea192a4807c22410476c2ad7f674388cf5f6/pyrig_private_overrides-1.2.17.tar.gz", hash = "sha256:99155920d050bb3ae3328e4518bfe80dbfcd1e098c3023dd5c2ddbded8b7b207", size = 5781, upload-time = "2026-12-21T17:54:50.904Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/23/78ebbbb681431c2537880fe11f9ff34405488a3b99a6f7931253b9ee26e1/pyrig_private_overrides-1.2.19.tar.gz", hash = "sha256:28c2114d3ae2003988c354cc4bb66a87d79e6132d5673630ef3e3234d988be5b", size = 5788, upload-time = "2026-12-23T19:13:32.951Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/ee/8c5cd5f60c036951d2a388cd7751908ac8247b0b740b051925b6dccec487/pyrig_private_overrides-1.2.17-py3-none-any.whl", hash = "sha256:329f7eb4fead7696e1247a81be90b9105f21e2277531c9a53f3cfdc320e671d3", size = 7520, upload-time = "2026-12-21T17:54:50.185Z" },
+    { url = "https://files.pythonhosted.org/packages/84/e2/f1cca01eeca11a043b6fda8980409c127558f7d7654dbfbe26e531cfb686/pyrig_private_overrides-1.2.19-py3-none-any.whl", hash = "sha256:c44f7c1b3c1955d47ffcd64842830520f00cea5a51e6c4f59c0026dc7ebd26dd", size = 7520, upload-time = "2026-12-23T19:13:32.181Z" },
 ]
 
 [[package]]
